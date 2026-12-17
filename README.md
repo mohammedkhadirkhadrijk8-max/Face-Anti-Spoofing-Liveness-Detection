@@ -1,5 +1,7 @@
 # Face Anti-Spoofing & Liveness Detection
 
+[Sample inference](inference_output.jpg) · [Training plots](results.png) · [Inference code](inference.py) · [Metrics](metrics.py)
+
 <p align="center">
   <strong>A PyTorch research prototype for classifying face images and video frames as bona fide or presentation attacks.</strong>
 </p>
